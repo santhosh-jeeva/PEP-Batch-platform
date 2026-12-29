@@ -1,0 +1,501 @@
+student_id,name,department,year,cgpa,coding_score,dsa_score,aptitude_score,attendance,communication_score,projects_count,internship_experience,preferred_domain
+STU001,Harish M,Mechanical,3,8.93,99,81,80,95,87,1,Yes,AI/ML
+STU002,Aishwarya B,EEE,3,7.46,78,92,63,82,57,1,Yes,Data Science
+STU003,Surya Raj,IT,3,8.13,100,93,81,78,84,2,No,AI/ML
+STU004,Keerthana Raj,Mechanical,4,8.07,54,40,53,77,84,2,Yes,AI/ML
+STU005,Keerthana S,AI&DS,4,6.17,69,74,84,77,59,2,No,Cybersecurity
+STU006,Dinesh Krishnan,ECE,3,7.48,67,100,69,78,66,4,Yes,AI/ML
+STU007,Pooja Devi,CSE,3,8.32,100,90,64,78,66,3,Yes,Data Science
+STU008,Karthik S,Mechanical,3,7.29,42,39,65,87,90,2,Yes,AI/ML
+STU009,Sanjay B,Mechanical,3,7.51,74,33,100,60,70,2,No,Cybersecurity
+STU010,Nithya Devi,AI&DS,3,7.7,58,69,100,78,74,4,Yes,AI/ML
+STU011,Keerthana Kumar,IT,3,7.42,77,100,63,94,68,2,No,Web Development
+STU012,Pooja S,EEE,3,7.83,80,70,67,84,77,0,Yes,Cloud Computing
+STU013,Praveen Prakash,EEE,3,8.46,68,71,89,83,68,1,No,Cloud Computing
+STU014,Priya Kumar,IT,3,10.0,94,92,64,80,76,3,No,Data Science
+STU015,Harish Raj,CSE,3,7.08,67,48,74,80,51,1,No,Cloud Computing
+STU016,Dinesh Raj,Mechanical,3,7.49,57,68,50,86,59,0,Yes,Cloud Computing
+STU017,Pooja Kumar,IT,3,8.16,92,67,78,84,100,0,No,AI/ML
+STU018,Rahul R,IT,4,8.43,88,91,76,92,86,3,No,Web Development
+STU019,Ravi Kumar,Mechanical,4,10.0,78,49,65,88,84,4,No,Web Development
+STU020,Surya Raj,EEE,3,7.57,88,67,88,87,78,2,Yes,Data Science
+STU021,Divya R,EEE,4,6.76,54,43,82,63,72,3,Yes,Cloud Computing
+STU022,Sanjay S,AI&DS,3,9.17,100,66,92,84,70,2,No,Cybersecurity
+STU023,Nithya Raj,CSE,3,8.43,69,83,95,80,60,4,Yes,Cybersecurity
+STU024,Praveen Prakash,AI&DS,3,7.69,78,76,62,81,60,1,Yes,Web Development
+STU025,Pooja Kumar,CSE,3,8.59,89,76,74,85,59,2,No,Cloud Computing
+STU026,Nithya B,CSE,3,9.28,100,73,75,85,65,3,No,AI/ML
+STU027,Vignesh Krishnan,AI&DS,3,7.97,86,96,87,90,67,2,No,Data Science
+STU028,Surya Kumar,IT,4,7.44,70,54,95,77,90,0,Yes,AI/ML
+STU029,Sanjay B,IT,4,8.43,100,65,94,88,69,1,Yes,AI/ML
+STU030,Ravi Raj,Mechanical,4,7.03,86,73,79,82,83,2,No,Web Development
+STU031,Harish B,AI&DS,4,7.7,60,49,62,75,86,2,Yes,Cybersecurity
+STU032,Dinesh Krishnan,CSE,3,9.21,100,70,58,74,94,4,No,Cloud Computing
+STU033,Harish Krishnan,EEE,3,8.46,90,97,65,94,66,2,Yes,Web Development
+STU034,Praveen Sharma,ECE,3,8.88,62,72,48,82,94,2,No,Web Development
+STU035,Rahul Krishnan,CSE,3,8.43,56,56,64,84,78,2,No,AI/ML
+STU036,Aishwarya M,Mechanical,3,8.82,76,54,73,97,95,2,No,AI/ML
+STU037,Monisha Devi,Mechanical,4,7.51,71,68,100,68,81,0,No,Cloud Computing
+STU038,Ananya M,EEE,3,5.48,47,60,82,76,76,0,Yes,Cybersecurity
+STU039,Aishwarya Krishnan,ECE,3,8.45,85,72,85,79,74,2,No,AI/ML
+STU040,Surya Prakash,EEE,3,9.18,80,73,79,76,79,0,Yes,Cybersecurity
+STU041,Aishwarya Prakash,AI&DS,3,7.53,86,97,56,69,71,3,No,Web Development
+STU042,Surya Sharma,ECE,3,5.97,48,77,66,87,69,2,No,AI/ML
+STU043,Sanjay Raj,CSE,4,7.5,65,61,74,79,81,1,No,Cloud Computing
+STU044,Keerthana M,CSE,3,9.15,85,69,82,82,100,4,Yes,AI/ML
+STU045,Vignesh R,EEE,3,8.07,82,64,57,86,94,2,No,AI/ML
+STU046,Karthik R,EEE,3,7.26,82,75,57,63,60,3,Yes,Data Science
+STU047,Rahul S,EEE,4,7.97,62,51,78,75,75,4,Yes,Web Development
+STU048,Sanjay B,IT,3,6.44,59,24,69,100,62,2,No,Cybersecurity
+STU049,Sanjay B,CSE,3,7.62,89,76,54,79,66,1,No,Web Development
+STU050,Ananya Prakash,EEE,4,7.83,70,56,100,85,92,3,No,Data Science
+STU051,Swetha Prakash,CSE,3,8.33,84,69,61,75,69,1,No,Web Development
+STU052,Ananya R,AI&DS,3,7.62,72,76,75,88,56,2,Yes,Data Science
+STU053,Ananya Raj,CSE,3,8.17,66,58,82,82,69,3,Yes,Data Science
+STU054,Surya Prakash,EEE,3,7.89,71,85,53,100,75,5,Yes,AI/ML
+STU055,Keerthana Devi,EEE,4,7.59,69,78,87,74,100,4,No,Cybersecurity
+STU056,Harish M,ECE,3,8.84,93,71,60,78,72,2,No,AI/ML
+STU057,Rahul Raj,Mechanical,3,8.38,84,66,70,72,85,2,Yes,Web Development
+STU058,Divya Raj,AI&DS,3,7.84,79,51,55,66,62,3,No,Web Development
+STU059,Ananya Prakash,IT,3,8.12,57,77,44,74,81,2,Yes,Cybersecurity
+STU060,Vijay Kumar,EEE,3,8.66,96,83,68,90,100,4,No,Cybersecurity
+STU061,Ananya B,EEE,4,9.26,92,56,76,88,72,1,No,AI/ML
+STU062,Ravi Prakash,AI&DS,3,7.15,66,72,80,91,58,2,No,Cybersecurity
+STU063,Swetha Sharma,AI&DS,4,7.79,81,77,45,84,75,3,Yes,Cybersecurity
+STU064,Monisha M,Mechanical,3,7.07,63,66,72,88,70,5,No,AI/ML
+STU065,Praveen R,AI&DS,4,6.72,59,100,97,92,69,4,No,Web Development
+STU066,Sanjay Krishnan,ECE,3,8.94,94,77,59,81,88,1,No,AI/ML
+STU067,Pooja Devi,EEE,4,7.79,75,65,46,72,67,3,No,Web Development
+STU068,Ananya Krishnan,ECE,4,7.07,96,67,83,83,58,4,No,Web Development
+STU069,Praveen Prakash,Mechanical,3,8.14,56,84,100,100,98,2,No,AI/ML
+STU070,Priya B,Mechanical,4,8.16,96,100,78,83,77,1,No,Cloud Computing
+STU071,Aishwarya Raj,AI&DS,3,6.48,41,36,74,79,70,2,Yes,AI/ML
+STU072,Praveen Krishnan,ECE,3,7.12,75,81,85,85,86,3,No,Data Science
+STU073,Rahul R,IT,3,8.36,97,63,87,72,76,2,No,AI/ML
+STU074,Surya Prakash,CSE,3,9.07,71,73,55,77,67,3,No,Data Science
+STU075,Monisha Prakash,IT,3,7.18,79,65,93,100,79,2,No,AI/ML
+STU076,Karthik Kumar,IT,3,7.87,64,56,60,74,67,0,No,Data Science
+STU077,Praveen Devi,ECE,3,8.64,84,96,95,79,87,3,No,Web Development
+STU078,Divya M,IT,4,9.31,85,100,47,85,75,1,Yes,AI/ML
+STU079,Karthik M,EEE,4,6.74,85,93,74,71,81,1,No,Web Development
+STU080,Aishwarya Raj,CSE,3,6.75,39,29,63,94,65,1,No,Web Development
+STU081,Aishwarya Sharma,CSE,3,8.52,75,63,73,87,71,0,No,Cybersecurity
+STU082,Keerthana B,ECE,3,8.19,61,40,48,69,72,4,Yes,Cloud Computing
+STU083,Monisha Kumar,Mechanical,3,6.5,87,72,69,80,100,5,Yes,Data Science
+STU084,Dinesh S,AI&DS,3,7.27,70,75,68,82,76,1,Yes,Data Science
+STU085,Vijay B,AI&DS,3,8.12,70,75,80,90,91,2,No,Data Science
+STU086,Karthik Prakash,IT,3,7.83,73,77,66,86,88,3,No,Cybersecurity
+STU087,Ananya Prakash,EEE,3,9.32,93,90,60,61,84,4,No,AI/ML
+STU088,Praveen R,CSE,4,8.18,73,76,86,92,59,1,No,Cybersecurity
+STU089,Aishwarya B,EEE,4,7.48,67,57,46,75,59,2,No,Data Science
+STU090,Priya Raj,ECE,3,7.18,63,68,54,89,71,3,No,AI/ML
+STU091,Ravi R,ECE,3,9.01,98,87,56,74,68,2,No,Cloud Computing
+STU092,Sanjay Sharma,AI&DS,3,8.2,91,88,82,92,82,1,No,AI/ML
+STU093,Sanjay R,ECE,3,9.17,51,68,55,82,73,4,Yes,Data Science
+STU094,Harish Krishnan,AI&DS,4,7.07,98,81,60,80,86,4,Yes,Cybersecurity
+STU095,Sanjay Prakash,ECE,4,7.33,82,68,49,80,73,3,No,AI/ML
+STU096,Ananya Devi,ECE,3,7.97,63,55,76,94,72,3,No,Cybersecurity
+STU097,Aishwarya S,CSE,3,8.28,100,91,76,98,69,2,Yes,Cloud Computing
+STU098,Arun Prakash,ECE,3,7.06,57,59,53,79,68,3,No,Cloud Computing
+STU099,Priya Krishnan,AI&DS,3,6.76,57,58,58,85,77,1,No,Web Development
+STU100,Praveen Raj,IT,3,9.24,71,74,97,92,75,1,No,AI/ML
+STU101,Vignesh Prakash,AI&DS,4,6.45,94,73,66,89,81,3,No,AI/ML
+STU102,Divya Prakash,EEE,3,8.26,79,55,89,78,64,1,No,Web Development
+STU103,Priya Sharma,ECE,4,7.09,73,68,77,76,75,2,No,AI/ML
+STU104,Ananya Devi,ECE,3,7.89,42,37,72,81,89,1,Yes,Cybersecurity
+STU105,Praveen Sharma,CSE,3,6.24,70,90,39,95,84,4,No,Cybersecurity
+STU106,Dinesh Raj,AI&DS,4,8.14,68,75,62,88,58,1,No,AI/ML
+STU107,Divya Sharma,AI&DS,3,7.78,100,100,68,86,80,1,Yes,Cloud Computing
+STU108,Priya Krishnan,AI&DS,3,6.08,40,46,69,88,67,0,No,Cybersecurity
+STU109,Praveen Devi,CSE,3,7.43,78,79,100,77,76,3,No,AI/ML
+STU110,Rahul Kumar,Mechanical,4,8.07,63,86,82,90,87,4,No,Data Science
+STU111,Harish B,AI&DS,4,7.5,62,52,76,83,62,1,No,Cloud Computing
+STU112,Ravi Prakash,ECE,3,7.64,76,44,58,83,80,3,No,Web Development
+STU113,Keerthana Prakash,EEE,3,9.1,75,62,72,88,79,1,No,AI/ML
+STU114,Dinesh S,CSE,3,8.14,64,72,63,90,83,3,Yes,AI/ML
+STU115,Pooja Sharma,CSE,4,7.41,98,77,65,81,63,3,Yes,Data Science
+STU116,Monisha Devi,CSE,3,7.81,76,59,80,88,65,1,Yes,Cloud Computing
+STU117,Priya Devi,Mechanical,3,7.13,67,76,84,78,70,1,Yes,Web Development
+STU118,Karthik Sharma,ECE,3,8.47,82,70,62,89,75,1,Yes,Data Science
+STU119,Rahul Kumar,IT,3,8.89,88,79,64,85,62,2,No,AI/ML
+STU120,Ravi M,IT,3,6.6,74,72,100,89,40,2,No,Web Development
+STU121,Vignesh Prakash,AI&DS,4,7.98,72,62,63,86,63,1,No,Web Development
+STU122,Nithya B,AI&DS,3,8.37,95,70,80,70,90,3,No,Cybersecurity
+STU123,Aishwarya R,CSE,3,7.45,82,50,80,88,87,0,No,Cybersecurity
+STU124,Ravi S,CSE,3,8.27,70,54,49,82,77,2,No,Cloud Computing
+STU125,Divya Devi,IT,3,7.95,61,49,85,73,64,3,No,Cybersecurity
+STU126,Sanjay R,ECE,4,7.53,67,77,76,83,81,4,No,AI/ML
+STU127,Dinesh B,IT,3,8.54,80,87,64,96,92,0,No,AI/ML
+STU128,Keerthana Raj,EEE,3,8.37,48,49,86,72,91,1,No,Cybersecurity
+STU129,Ananya Devi,IT,4,7.89,92,65,86,58,82,4,Yes,Cloud Computing
+STU130,Vijay S,ECE,3,9.16,87,70,92,81,58,3,Yes,Cybersecurity
+STU131,Nithya Raj,ECE,3,5.99,59,71,58,82,82,3,No,Cybersecurity
+STU132,Divya S,IT,3,7.54,59,48,81,89,62,2,Yes,Cybersecurity
+STU133,Ananya Devi,EEE,3,9.54,95,100,89,84,66,3,No,AI/ML
+STU134,Aishwarya Prakash,Mechanical,4,8.94,100,76,80,71,74,3,Yes,Cloud Computing
+STU135,Dinesh M,IT,4,7.53,79,80,63,92,75,0,No,AI/ML
+STU136,Dinesh Sharma,CSE,3,8.7,80,83,82,88,63,3,Yes,Data Science
+STU137,Vijay B,IT,3,7.89,57,44,71,83,78,4,No,Data Science
+STU138,Sanjay B,CSE,4,7.44,67,86,84,72,75,2,Yes,Data Science
+STU139,Monisha Raj,AI&DS,3,8.08,78,58,67,81,87,1,No,Cybersecurity
+STU140,Ravi Kumar,CSE,3,8.15,56,78,55,100,76,1,No,Cybersecurity
+STU141,Nithya Sharma,IT,3,7.43,45,48,72,87,71,3,No,Cybersecurity
+STU142,Vijay R,EEE,3,7.47,80,56,69,76,80,1,No,Cloud Computing
+STU143,Surya S,EEE,3,5.48,62,69,49,71,67,2,No,Cybersecurity
+STU144,Monisha Prakash,CSE,3,7.52,51,49,78,93,65,3,Yes,Cybersecurity
+STU145,Sanjay Sharma,Mechanical,4,8.2,85,64,91,76,74,4,Yes,Web Development
+STU146,Dinesh Prakash,IT,3,9.56,100,78,62,100,96,2,No,Cloud Computing
+STU147,Nithya Kumar,EEE,3,9.27,75,69,80,80,65,5,No,Data Science
+STU148,Sanjay S,Mechanical,3,7.59,100,97,60,71,81,5,Yes,Cybersecurity
+STU149,Arun Devi,EEE,3,7.76,63,95,82,84,84,3,No,Data Science
+STU150,Priya Sharma,ECE,3,8.27,60,38,52,85,76,1,Yes,AI/ML
+STU151,Vignesh R,EEE,3,7.68,44,89,80,69,87,3,No,Cloud Computing
+STU152,Praveen Prakash,CSE,3,7.7,67,86,84,80,59,3,No,Data Science
+STU153,Vignesh Sharma,IT,4,8.09,64,62,52,83,74,2,No,Data Science
+STU154,Surya M,ECE,4,8.44,73,68,68,78,82,3,Yes,Web Development
+STU155,Praveen R,AI&DS,3,8.53,76,70,70,76,60,3,Yes,Cloud Computing
+STU156,Swetha Krishnan,Mechanical,4,7.97,86,68,65,79,80,3,No,Cybersecurity
+STU157,Karthik Kumar,EEE,3,8.34,52,61,51,70,64,1,No,Cybersecurity
+STU158,Rahul Kumar,EEE,4,7.62,64,63,82,76,67,0,No,Cybersecurity
+STU159,Priya Kumar,IT,4,6.81,65,81,78,89,57,0,No,Cybersecurity
+STU160,Divya Krishnan,AI&DS,3,8.81,76,52,100,91,89,2,Yes,Data Science
+STU161,Surya Devi,ECE,3,5.9,69,63,76,100,70,4,Yes,Cybersecurity
+STU162,Keerthana M,Mechanical,4,9.12,100,77,74,59,57,3,No,Cloud Computing
+STU163,Harish Raj,AI&DS,3,8.13,85,92,56,96,79,0,No,Data Science
+STU164,Ravi S,EEE,3,6.4,82,77,71,81,75,1,Yes,Data Science
+STU165,Aishwarya R,IT,3,8.39,56,53,90,80,66,2,No,Data Science
+STU166,Surya Devi,CSE,3,8.27,59,56,72,78,69,1,Yes,Web Development
+STU167,Pooja Krishnan,Mechanical,4,7.36,75,52,89,66,79,2,No,AI/ML
+STU168,Harish Kumar,EEE,3,9.14,70,65,72,92,87,3,No,Cybersecurity
+STU169,Nithya Kumar,ECE,3,7.24,51,66,66,85,56,1,No,Web Development
+STU170,Pooja B,IT,3,7.43,78,69,88,83,76,4,Yes,Data Science
+STU171,Harish B,ECE,3,6.53,68,62,85,91,66,3,No,Web Development
+STU172,Divya M,ECE,3,6.44,92,86,72,82,60,2,No,Web Development
+STU173,Rahul S,IT,3,6.56,83,51,73,81,67,4,No,Cloud Computing
+STU174,Ravi Kumar,IT,4,5.69,69,82,84,100,100,2,No,AI/ML
+STU175,Ananya Kumar,IT,3,8.16,68,66,71,75,75,1,No,Cloud Computing
+STU176,Vignesh Raj,EEE,3,6.9,65,65,61,82,78,2,No,Cloud Computing
+STU177,Nithya Raj,EEE,3,8.15,85,47,68,83,87,1,No,Data Science
+STU178,Vijay Raj,CSE,3,8.46,67,74,53,85,74,2,No,Web Development
+STU179,Vignesh B,IT,3,8.23,100,94,62,87,77,5,No,AI/ML
+STU180,Pooja B,IT,4,6.93,46,44,69,75,82,3,Yes,Cloud Computing
+STU181,Monisha Krishnan,Mechanical,3,9.51,100,78,56,86,75,0,Yes,Cybersecurity
+STU182,Surya Raj,CSE,3,8.46,62,44,63,85,64,2,Yes,Cybersecurity
+STU183,Rahul B,IT,3,7.71,67,80,91,74,61,2,Yes,Web Development
+STU184,Monisha Sharma,CSE,3,8.19,84,81,56,87,73,2,No,AI/ML
+STU185,Divya R,ECE,3,8.73,83,78,50,57,62,2,No,Data Science
+STU186,Ananya Sharma,AI&DS,3,8.89,77,71,59,87,71,2,Yes,Data Science
+STU187,Divya R,ECE,3,8.4,87,88,69,72,61,2,No,Cybersecurity
+STU188,Vijay M,EEE,3,8.51,89,73,58,100,85,2,No,Cloud Computing
+STU189,Harish Prakash,ECE,3,7.5,97,57,97,93,100,3,Yes,Cloud Computing
+STU190,Aishwarya Krishnan,Mechanical,3,9.19,100,93,78,71,82,3,Yes,Data Science
+STU191,Monisha Raj,ECE,3,8.83,81,58,82,96,67,0,No,Cybersecurity
+STU192,Aishwarya Raj,IT,3,7.37,63,53,70,81,93,2,No,Web Development
+STU193,Divya B,CSE,3,7.74,91,57,70,75,70,0,No,Cybersecurity
+STU194,Harish Devi,ECE,4,8.78,94,88,79,82,82,2,Yes,Cloud Computing
+STU195,Keerthana Devi,AI&DS,3,6.84,69,63,61,78,96,4,No,Data Science
+STU196,Surya Kumar,EEE,3,8.96,93,94,82,82,69,3,No,Cloud Computing
+STU197,Swetha B,ECE,3,7.05,60,60,63,84,54,3,No,Data Science
+STU198,Swetha B,ECE,4,7.96,92,92,36,85,71,3,No,AI/ML
+STU199,Divya Devi,EEE,4,8.43,99,91,43,72,66,2,Yes,Web Development
+STU200,Pooja S,ECE,4,8.41,63,53,58,88,49,2,No,Data Science
+STU201,Ananya Krishnan,AI&DS,4,8.3,88,71,74,83,77,4,No,Cybersecurity
+STU202,Pooja R,ECE,3,9.05,80,56,81,94,78,1,Yes,Data Science
+STU203,Rahul Devi,ECE,3,6.38,52,41,73,77,71,0,No,AI/ML
+STU204,Rahul Raj,ECE,3,7.06,91,94,73,76,89,2,Yes,AI/ML
+STU205,Vijay B,IT,3,8.25,59,49,90,80,70,3,Yes,AI/ML
+STU206,Divya Krishnan,EEE,3,8.27,65,62,69,76,73,5,No,AI/ML
+STU207,Sanjay Krishnan,AI&DS,4,8.11,71,76,65,79,54,2,No,Cybersecurity
+STU208,Ananya B,ECE,3,6.45,87,87,74,74,75,0,No,Cloud Computing
+STU209,Sanjay B,Mechanical,3,9.81,100,66,56,93,58,0,No,Cloud Computing
+STU210,Arun Raj,AI&DS,3,9.22,78,69,87,71,92,1,Yes,Cloud Computing
+STU211,Swetha R,ECE,3,5.11,65,21,93,99,62,1,No,AI/ML
+STU212,Karthik Kumar,AI&DS,3,9.54,77,52,91,88,72,0,No,AI/ML
+STU213,Priya M,ECE,4,8.87,92,61,71,92,76,4,No,Cloud Computing
+STU214,Divya Raj,CSE,3,9.03,83,66,61,100,89,4,No,Data Science
+STU215,Divya Raj,EEE,4,7.23,56,58,53,89,86,1,Yes,AI/ML
+STU216,Nithya Kumar,AI&DS,3,6.16,73,66,80,89,89,3,No,Cybersecurity
+STU217,Monisha Raj,IT,3,6.73,63,64,61,100,84,4,Yes,Cloud Computing
+STU218,Arun Sharma,AI&DS,3,7.5,79,68,84,75,63,4,No,AI/ML
+STU219,Pooja Devi,CSE,3,7.78,78,96,82,71,75,1,No,AI/ML
+STU220,Nithya Krishnan,AI&DS,3,7.79,79,75,100,72,81,3,No,AI/ML
+STU221,Arun S,CSE,4,7.87,100,96,85,96,82,2,Yes,Data Science
+STU222,Arun B,AI&DS,4,7.33,44,52,71,78,90,4,Yes,AI/ML
+STU223,Sanjay Raj,AI&DS,3,7.1,67,87,69,73,76,5,Yes,Data Science
+STU224,Ravi Devi,IT,4,8.41,79,70,74,82,86,3,No,Data Science
+STU225,Ravi Krishnan,IT,3,7.39,85,72,62,91,81,0,Yes,Cybersecurity
+STU226,Monisha M,ECE,4,7.78,91,58,70,87,64,3,Yes,Web Development
+STU227,Pooja B,AI&DS,3,6.92,57,63,63,96,64,2,No,Data Science
+STU228,Ravi S,AI&DS,3,7.9,97,80,86,72,87,3,Yes,Cloud Computing
+STU229,Priya Sharma,CSE,3,8.43,82,82,61,91,67,2,No,Cloud Computing
+STU230,Dinesh Prakash,ECE,3,6.61,60,56,65,100,86,2,No,Web Development
+STU231,Rahul R,IT,4,8.34,83,77,54,87,81,1,No,Data Science
+STU232,Divya Raj,AI&DS,3,7.99,79,66,77,76,71,1,Yes,Web Development
+STU233,Rahul Raj,AI&DS,3,7.57,75,61,97,94,100,3,No,AI/ML
+STU234,Vijay Sharma,CSE,3,6.89,95,81,80,83,81,1,No,AI/ML
+STU235,Ravi S,CSE,4,8.13,77,84,64,97,94,3,Yes,Cloud Computing
+STU236,Ravi Sharma,Mechanical,3,7.09,65,67,69,78,77,3,Yes,Data Science
+STU237,Arun Krishnan,Mechanical,3,7.54,87,70,71,83,82,3,No,Cybersecurity
+STU238,Arun R,ECE,3,9.58,72,64,87,78,70,3,Yes,Data Science
+STU239,Keerthana Sharma,ECE,4,6.29,57,100,72,94,86,2,No,AI/ML
+STU240,Arun B,AI&DS,3,9.45,100,63,77,89,67,4,No,Cybersecurity
+STU241,Praveen Prakash,EEE,3,9.42,78,86,38,78,74,3,No,AI/ML
+STU242,Divya Sharma,AI&DS,3,7.87,83,68,88,94,96,1,Yes,AI/ML
+STU243,Aishwarya Prakash,CSE,3,8.82,58,76,69,92,71,3,Yes,Data Science
+STU244,Nithya R,IT,3,8.25,72,50,87,76,64,4,No,Cloud Computing
+STU245,Keerthana Sharma,IT,3,7.51,35,66,68,100,74,4,No,Cybersecurity
+STU246,Rahul Kumar,ECE,3,8.05,92,97,75,100,88,5,Yes,Web Development
+STU247,Surya B,IT,4,7.8,80,72,79,92,76,2,No,Cloud Computing
+STU248,Nithya Kumar,CSE,3,5.44,68,43,52,76,78,4,No,AI/ML
+STU249,Ananya Kumar,AI&DS,4,8.14,75,77,84,82,60,3,No,Cybersecurity
+STU250,Sanjay R,Mechanical,3,7.56,88,100,76,87,78,3,No,Cybersecurity
+STU251,Harish Raj,IT,3,8.54,88,59,68,84,76,4,No,Cloud Computing
+STU252,Priya Devi,IT,4,8.68,87,86,96,92,71,3,No,Web Development
+STU253,Priya B,IT,4,7.19,80,74,76,77,79,3,Yes,AI/ML
+STU254,Keerthana Prakash,EEE,3,6.81,67,71,60,91,93,2,No,Cybersecurity
+STU255,Vignesh S,CSE,3,6.41,81,92,76,72,74,3,No,Cloud Computing
+STU256,Dinesh Raj,IT,3,7.75,85,85,87,83,92,2,No,Web Development
+STU257,Aishwarya S,ECE,3,6.73,59,74,59,85,75,2,No,AI/ML
+STU258,Swetha Krishnan,EEE,3,6.66,43,42,100,76,70,2,Yes,Cybersecurity
+STU259,Keerthana Kumar,ECE,4,7.14,52,50,74,73,85,2,No,Web Development
+STU260,Keerthana S,AI&DS,3,6.97,70,66,77,77,73,4,No,AI/ML
+STU261,Swetha Kumar,Mechanical,3,6.22,71,66,87,80,69,3,No,Cybersecurity
+STU262,Ravi M,CSE,3,9.43,80,89,90,97,78,2,Yes,Data Science
+STU263,Monisha Prakash,ECE,3,8.61,85,79,85,75,78,4,Yes,Cloud Computing
+STU264,Ravi S,ECE,3,7.17,57,54,88,100,75,0,Yes,Cloud Computing
+STU265,Monisha Kumar,IT,3,6.99,49,56,87,99,78,2,No,Data Science
+STU266,Sanjay M,AI&DS,4,7.68,45,34,67,70,71,5,No,Cloud Computing
+STU267,Nithya R,AI&DS,3,7.06,43,50,76,70,74,3,No,Cybersecurity
+STU268,Harish S,ECE,3,7.07,100,98,55,70,74,4,No,Web Development
+STU269,Surya Krishnan,CSE,3,8.35,53,42,60,77,58,0,Yes,Cloud Computing
+STU270,Praveen R,EEE,3,5.22,48,39,81,97,78,4,No,Web Development
+STU271,Priya M,Mechanical,3,8.21,71,74,77,83,97,2,No,Web Development
+STU272,Ravi Sharma,IT,3,7.23,69,54,75,76,75,3,No,Cloud Computing
+STU273,Vijay Prakash,ECE,3,8.61,69,77,62,83,79,3,Yes,Cloud Computing
+STU274,Sanjay M,AI&DS,3,7.41,77,63,84,87,86,2,Yes,Cloud Computing
+STU275,Pooja M,EEE,3,7.89,57,62,67,74,64,0,No,AI/ML
+STU276,Nithya S,CSE,3,9.13,100,65,70,83,95,2,Yes,Web Development
+STU277,Dinesh Prakash,ECE,3,7.03,67,70,74,93,71,1,No,Data Science
+STU278,Vijay Devi,IT,3,7.66,89,100,74,82,81,6,Yes,AI/ML
+STU279,Ravi Raj,CSE,4,6.93,83,100,79,83,90,6,No,AI/ML
+STU280,Praveen R,ECE,3,8.68,67,79,65,84,70,0,Yes,AI/ML
+STU281,Harish B,ECE,4,8.01,69,66,66,87,79,2,Yes,Cybersecurity
+STU282,Karthik Sharma,AI&DS,4,8.37,89,92,91,76,67,2,Yes,AI/ML
+STU283,Karthik S,IT,3,9.29,78,93,83,94,66,0,Yes,AI/ML
+STU284,Vignesh B,AI&DS,3,8.46,65,83,66,86,90,0,Yes,Data Science
+STU285,Aishwarya S,ECE,3,8.48,76,69,59,81,80,1,No,Cloud Computing
+STU286,Vignesh Sharma,IT,4,8.38,77,66,80,82,62,3,No,Cloud Computing
+STU287,Sanjay B,AI&DS,3,6.43,44,73,57,92,67,0,No,AI/ML
+STU288,Praveen Sharma,Mechanical,3,7.94,87,62,72,69,80,5,No,Cybersecurity
+STU289,Praveen Prakash,ECE,4,7.44,61,51,90,71,91,0,Yes,Data Science
+STU290,Keerthana Raj,IT,4,6.84,82,81,75,100,84,2,No,Cloud Computing
+STU291,Pooja Kumar,ECE,3,8.11,61,74,61,91,85,2,No,Cybersecurity
+STU292,Keerthana Prakash,EEE,3,7.46,92,72,86,76,68,1,Yes,AI/ML
+STU293,Pooja Devi,EEE,3,7.93,55,58,59,80,77,2,No,Web Development
+STU294,Harish Raj,Mechanical,4,7.75,99,100,47,84,75,1,Yes,Data Science
+STU295,Rahul Sharma,IT,3,6.29,69,66,66,66,90,3,No,Cloud Computing
+STU296,Vijay S,ECE,3,6.78,90,77,58,80,52,1,No,Data Science
+STU297,Nithya Prakash,CSE,3,6.87,80,85,61,65,98,4,Yes,Web Development
+STU298,Harish M,IT,3,7.03,48,70,72,76,68,0,No,Cybersecurity
+STU299,Swetha Devi,EEE,4,7.5,49,65,69,77,44,3,No,AI/ML
+STU300,Praveen Raj,EEE,3,8.81,62,54,52,91,81,1,No,AI/ML
+STU301,Harish Devi,ECE,3,8.62,98,88,95,87,84,2,No,Web Development
+STU302,Praveen R,AI&DS,3,9.52,90,70,88,73,89,1,No,Data Science
+STU303,Keerthana B,ECE,3,6.08,85,87,71,82,75,2,No,Cloud Computing
+STU304,Ravi Krishnan,Mechanical,3,9.05,96,76,82,96,78,3,No,Cloud Computing
+STU305,Nithya Prakash,EEE,3,7.75,82,74,71,63,81,5,No,Cybersecurity
+STU306,Surya Raj,CSE,3,8.31,81,60,74,89,88,3,No,Cybersecurity
+STU307,Karthik B,IT,4,8.79,67,60,83,95,70,1,No,AI/ML
+STU308,Surya R,IT,3,7.98,92,66,47,68,71,1,No,AI/ML
+STU309,Vignesh Devi,CSE,3,9.22,71,49,90,81,77,3,No,AI/ML
+STU310,Priya S,Mechanical,3,7.45,92,86,77,66,71,2,No,Cloud Computing
+STU311,Surya Krishnan,ECE,3,7.75,69,75,76,83,80,3,No,Cloud Computing
+STU312,Swetha Devi,CSE,3,6.02,54,65,95,84,94,3,Yes,AI/ML
+STU313,Surya Devi,AI&DS,3,7.98,63,86,85,75,80,1,No,Data Science
+STU314,Pooja S,Mechanical,3,6.94,81,90,94,75,74,1,No,Cybersecurity
+STU315,Divya S,CSE,3,9.01,84,38,65,78,94,3,No,Cybersecurity
+STU316,Rahul Devi,IT,3,7.33,62,56,88,92,72,2,No,Cybersecurity
+STU317,Harish B,AI&DS,4,7.48,61,70,90,92,72,2,Yes,AI/ML
+STU318,Arun B,ECE,3,7.22,59,82,70,79,56,1,No,Data Science
+STU319,Pooja Raj,IT,3,7.5,51,57,86,80,66,1,No,Cloud Computing
+STU320,Priya Kumar,Mechanical,3,7.92,52,42,77,80,66,2,No,AI/ML
+STU321,Keerthana Sharma,EEE,3,6.44,51,60,76,82,100,0,Yes,Cloud Computing
+STU322,Vignesh Devi,IT,3,7.48,54,64,59,90,63,0,No,Cybersecurity
+STU323,Priya R,ECE,3,8.43,95,51,61,92,91,3,No,Data Science
+STU324,Karthik Devi,IT,3,7.7,83,76,84,79,63,2,Yes,Web Development
+STU325,Praveen Krishnan,Mechanical,3,7.71,92,87,91,75,89,3,No,Data Science
+STU326,Harish S,AI&DS,3,6.87,49,59,59,77,80,3,Yes,Web Development
+STU327,Aishwarya Kumar,IT,3,6.87,85,82,79,89,58,1,Yes,Data Science
+STU328,Praveen Krishnan,CSE,3,7.92,89,91,84,92,81,2,Yes,Data Science
+STU329,Vijay S,Mechanical,3,7.57,44,66,69,76,67,1,No,Data Science
+STU330,Praveen Devi,IT,4,7.87,72,55,55,87,77,3,Yes,Data Science
+STU331,Pooja Kumar,IT,4,7.36,65,82,62,91,65,2,No,Cybersecurity
+STU332,Vijay Sharma,EEE,3,7.4,44,70,68,74,88,2,No,Web Development
+STU333,Vijay Devi,ECE,3,8.48,92,81,100,80,100,1,No,AI/ML
+STU334,Sanjay Devi,EEE,4,8.12,98,81,68,76,71,3,No,Web Development
+STU335,Nithya Sharma,EEE,3,7.32,79,61,51,70,86,1,No,Web Development
+STU336,Harish Devi,Mechanical,4,7.9,68,71,77,80,78,4,No,AI/ML
+STU337,Aishwarya Raj,AI&DS,3,8.19,57,60,68,74,86,3,No,Cybersecurity
+STU338,Ravi S,AI&DS,4,6.22,62,70,86,86,92,2,No,Cybersecurity
+STU339,Swetha M,ECE,3,9.55,90,93,65,89,95,0,No,AI/ML
+STU340,Priya Devi,IT,3,7.71,83,80,56,91,69,3,Yes,AI/ML
+STU341,Vignesh Krishnan,Mechanical,3,8.76,52,37,100,81,92,3,No,Web Development
+STU342,Sanjay Prakash,EEE,4,9.75,100,87,96,78,99,1,No,Cybersecurity
+STU343,Keerthana M,EEE,3,7.13,70,54,93,76,52,3,Yes,Cloud Computing
+STU344,Priya Devi,ECE,3,7.01,85,69,99,85,76,3,No,Web Development
+STU345,Sanjay M,ECE,3,7.55,82,64,69,83,48,3,Yes,Data Science
+STU346,Monisha Kumar,IT,3,9.17,99,56,57,96,79,3,No,Cloud Computing
+STU347,Keerthana Sharma,ECE,3,7.26,79,96,55,77,71,3,No,Cloud Computing
+STU348,Karthik Devi,CSE,4,9.2,70,65,76,83,62,4,No,Cloud Computing
+STU349,Monisha B,AI&DS,3,7.75,71,73,90,78,90,2,Yes,Cloud Computing
+STU350,Vijay M,IT,3,8.93,73,69,68,75,81,1,Yes,Data Science
+STU351,Divya Devi,Mechanical,3,7.72,84,60,78,97,100,4,Yes,Cloud Computing
+STU352,Karthik Prakash,ECE,3,9.12,78,89,60,80,74,2,No,Cloud Computing
+STU353,Pooja S,AI&DS,3,7.06,83,84,68,88,76,4,Yes,Cybersecurity
+STU354,Vignesh B,AI&DS,4,6.09,52,75,75,74,90,3,No,Data Science
+STU355,Sanjay Prakash,Mechanical,3,7.1,58,67,69,79,84,1,No,Cloud Computing
+STU356,Harish S,Mechanical,4,6.64,31,30,65,86,95,3,No,AI/ML
+STU357,Surya R,CSE,3,9.55,100,76,73,85,61,3,No,AI/ML
+STU358,Ananya Prakash,IT,3,7.79,73,53,85,91,77,3,No,Web Development
+STU359,Nithya B,EEE,4,5.56,69,64,64,73,66,1,No,Cybersecurity
+STU360,Swetha R,EEE,4,6.93,68,73,67,92,76,2,No,Data Science
+STU361,Harish Krishnan,EEE,4,9.83,92,94,67,93,76,2,Yes,Web Development
+STU362,Monisha R,ECE,3,8.43,79,95,57,70,76,3,No,Cybersecurity
+STU363,Ananya M,Mechanical,3,7.73,46,32,87,87,85,1,Yes,Cybersecurity
+STU364,Keerthana Raj,CSE,3,6.85,89,100,100,87,74,3,No,AI/ML
+STU365,Ravi R,CSE,4,6.98,68,56,96,94,75,2,No,Data Science
+STU366,Surya Prakash,CSE,3,7.02,59,60,81,79,74,2,No,Data Science
+STU367,Ravi Devi,Mechanical,3,8.4,78,70,66,80,68,0,No,Data Science
+STU368,Dinesh Kumar,AI&DS,3,9.27,73,70,70,86,59,0,Yes,Cloud Computing
+STU369,Vignesh Prakash,AI&DS,3,7.02,60,65,100,71,67,2,No,Data Science
+STU370,Divya Prakash,Mechanical,3,7.32,45,33,92,83,92,3,No,AI/ML
+STU371,Ananya Prakash,AI&DS,3,9.38,84,75,47,78,78,2,Yes,AI/ML
+STU372,Vignesh Raj,EEE,3,7.01,64,56,78,91,74,1,No,Cybersecurity
+STU373,Keerthana B,ECE,3,7.6,84,73,73,78,67,2,No,Cybersecurity
+STU374,Dinesh Raj,Mechanical,3,7.96,100,75,80,96,76,1,Yes,Cloud Computing
+STU375,Ananya Devi,EEE,3,7.65,69,76,69,88,77,2,No,Cloud Computing
+STU376,Rahul Kumar,CSE,3,8.01,62,79,100,92,79,4,No,AI/ML
+STU377,Harish Devi,EEE,3,7.72,42,67,50,95,81,0,No,AI/ML
+STU378,Aishwarya Raj,CSE,3,7.53,69,49,79,94,76,4,Yes,Cybersecurity
+STU379,Swetha B,Mechanical,3,6.51,69,74,67,87,87,2,No,Cloud Computing
+STU380,Sanjay B,AI&DS,4,8.25,59,74,78,76,76,4,No,Cybersecurity
+STU381,Dinesh Kumar,ECE,3,7.82,74,81,75,88,76,2,No,Data Science
+STU382,Keerthana M,EEE,3,7.73,54,59,67,82,69,2,Yes,Cybersecurity
+STU383,Karthik Sharma,AI&DS,3,8.56,88,97,61,81,54,3,No,Cybersecurity
+STU384,Karthik M,CSE,3,9.29,83,54,77,85,77,1,No,Cloud Computing
+STU385,Rahul Sharma,Mechanical,3,7.95,61,62,76,79,74,1,Yes,Cloud Computing
+STU386,Priya Krishnan,IT,4,7.79,50,69,80,90,56,3,No,Web Development
+STU387,Sanjay Krishnan,Mechanical,3,8.13,82,57,67,80,69,1,Yes,AI/ML
+STU388,Nithya S,Mechanical,3,6.82,72,65,66,75,69,3,No,AI/ML
+STU389,Karthik Kumar,EEE,3,8.51,55,49,62,89,71,2,No,AI/ML
+STU390,Dinesh M,EEE,3,7.32,97,66,73,82,73,2,No,AI/ML
+STU391,Ravi R,IT,3,6.36,55,41,67,97,75,2,No,Cybersecurity
+STU392,Swetha Raj,CSE,3,7.04,62,90,69,81,75,2,No,Web Development
+STU393,Harish Devi,AI&DS,4,8.68,65,67,86,88,75,1,No,Data Science
+STU394,Swetha B,EEE,3,9.46,90,75,73,95,69,3,Yes,Web Development
+STU395,Keerthana S,IT,3,10.0,90,76,77,83,87,6,No,Web Development
+STU396,Vijay S,ECE,4,7.8,70,62,46,99,63,1,Yes,Data Science
+STU397,Divya Krishnan,AI&DS,3,8.48,72,59,70,91,87,3,Yes,Cybersecurity
+STU398,Arun B,Mechanical,4,6.09,91,63,65,94,81,2,Yes,Data Science
+STU399,Monisha R,ECE,3,7.31,93,87,55,83,69,2,Yes,Cybersecurity
+STU400,Vignesh Krishnan,EEE,4,8.24,80,95,59,94,61,2,No,Web Development
+STU401,Priya S,ECE,4,8.18,84,99,77,91,76,0,No,Data Science
+STU402,Dinesh Krishnan,EEE,3,8.57,67,67,62,85,73,2,No,Cloud Computing
+STU403,Harish R,EEE,4,8.57,91,99,53,84,90,3,No,AI/ML
+STU404,Rahul Prakash,ECE,3,7.77,93,61,71,89,68,5,No,Data Science
+STU405,Rahul Raj,Mechanical,3,7.23,69,40,57,75,72,2,No,Data Science
+STU406,Priya Devi,AI&DS,4,7.98,64,34,79,70,80,3,No,Web Development
+STU407,Vignesh S,Mechanical,3,8.07,59,76,68,72,89,4,No,Data Science
+STU408,Arun Sharma,Mechanical,3,7.19,81,77,68,61,74,3,No,Data Science
+STU409,Monisha Sharma,CSE,3,6.09,68,65,72,88,70,1,No,AI/ML
+STU410,Ravi S,IT,3,7.26,79,63,55,71,78,3,Yes,Web Development
+STU411,Vijay Devi,Mechanical,3,6.72,56,58,78,100,100,3,No,Cybersecurity
+STU412,Pooja Raj,ECE,3,8.42,79,57,96,87,64,5,No,Cloud Computing
+STU413,Priya Prakash,ECE,3,8.72,99,78,89,70,73,2,No,Cybersecurity
+STU414,Ananya Prakash,ECE,3,7.52,62,56,27,79,72,3,No,Cybersecurity
+STU415,Aishwarya Kumar,EEE,3,7.88,87,78,79,68,80,2,No,Cloud Computing
+STU416,Pooja B,AI&DS,3,7.19,49,50,82,84,71,4,Yes,Cybersecurity
+STU417,Ravi S,CSE,4,7.48,59,59,53,89,77,2,No,Cloud Computing
+STU418,Nithya Sharma,IT,3,8.51,58,39,60,82,78,1,No,Cybersecurity
+STU419,Pooja S,EEE,4,7.2,67,56,49,90,68,3,Yes,Cloud Computing
+STU420,Keerthana B,IT,4,7.66,48,41,73,69,74,3,No,Cloud Computing
+STU421,Divya M,AI&DS,3,7.96,88,96,88,87,49,2,No,Cybersecurity
+STU422,Harish Kumar,ECE,4,7.87,72,50,74,79,91,0,No,Data Science
+STU423,Nithya Kumar,ECE,3,7.55,54,95,73,79,61,3,Yes,Cybersecurity
+STU424,Vignesh R,Mechanical,3,8.33,88,67,76,90,70,3,Yes,Data Science
+STU425,Priya R,CSE,3,8.91,78,86,83,77,73,4,No,Data Science
+STU426,Monisha Sharma,EEE,4,7.23,62,67,52,86,79,2,No,Data Science
+STU427,Rahul Raj,EEE,4,7.3,81,81,95,85,71,4,No,AI/ML
+STU428,Surya S,AI&DS,3,7.09,59,41,63,85,79,5,No,Web Development
+STU429,Surya Raj,AI&DS,3,7.59,73,55,75,78,77,2,Yes,AI/ML
+STU430,Surya Raj,EEE,3,6.58,48,36,59,82,61,3,No,Cloud Computing
+STU431,Ananya Raj,IT,4,8.27,59,66,58,86,61,2,Yes,Cybersecurity
+STU432,Dinesh Prakash,AI&DS,3,9.12,58,53,88,100,81,2,No,Cloud Computing
+STU433,Vijay Prakash,CSE,3,7.9,83,51,61,89,57,1,Yes,Cybersecurity
+STU434,Priya Sharma,IT,3,6.96,62,52,45,75,66,5,No,Web Development
+STU435,Karthik R,EEE,3,8.71,80,81,81,76,87,4,No,Web Development
+STU436,Ananya S,IT,3,8.26,59,71,57,73,65,3,Yes,Data Science
+STU437,Aishwarya S,EEE,3,6.27,84,78,66,97,75,3,Yes,Cloud Computing
+STU438,Aishwarya Devi,IT,4,8.06,66,54,49,88,65,1,Yes,Cybersecurity
+STU439,Ravi Kumar,ECE,4,7.45,79,56,61,87,68,1,No,Web Development
+STU440,Rahul Devi,Mechanical,3,7.79,60,78,78,83,74,1,No,Web Development
+STU441,Dinesh Devi,EEE,3,8.1,72,44,76,87,74,1,Yes,AI/ML
+STU442,Ravi Sharma,ECE,3,6.6,33,60,61,80,56,5,Yes,Data Science
+STU443,Priya S,Mechanical,3,7.95,64,51,59,72,68,2,Yes,Cloud Computing
+STU444,Rahul B,AI&DS,3,9.22,85,95,71,90,75,0,No,Data Science
+STU445,Aishwarya Krishnan,AI&DS,3,7.93,64,73,88,100,83,4,No,Cloud Computing
+STU446,Ravi S,Mechanical,4,7.55,52,67,78,98,66,4,No,AI/ML
+STU447,Arun R,ECE,4,6.79,68,99,62,85,94,1,No,Cloud Computing
+STU448,Monisha R,ECE,3,8.25,61,29,71,81,90,1,No,Cloud Computing
+STU449,Vignesh B,AI&DS,3,7.76,80,64,61,86,56,2,Yes,Web Development
+STU450,Harish Kumar,Mechanical,3,6.61,70,68,58,89,71,1,No,Web Development
+STU451,Surya Sharma,EEE,3,9.58,100,65,50,96,70,2,No,Data Science
+STU452,Dinesh R,CSE,3,7.36,67,55,40,88,58,0,Yes,Cloud Computing
+STU453,Monisha Krishnan,CSE,3,7.74,79,33,100,83,97,2,No,Data Science
+STU454,Ravi Raj,Mechanical,3,8.11,68,67,74,77,59,0,No,AI/ML
+STU455,Surya Sharma,EEE,3,7.58,46,74,74,83,75,3,Yes,Web Development
+STU456,Arun Krishnan,EEE,4,8.01,69,42,58,85,72,0,Yes,Data Science
+STU457,Priya Prakash,CSE,3,5.88,44,41,89,73,85,3,No,Web Development
+STU458,Ananya Raj,Mechanical,4,7.7,79,90,93,81,72,3,Yes,Web Development
+STU459,Arun Kumar,Mechanical,3,7.89,78,100,80,84,87,3,No,Cloud Computing
+STU460,Divya Sharma,CSE,3,6.55,51,79,64,87,67,1,No,Cybersecurity
+STU461,Nithya Raj,CSE,4,8.28,80,62,59,86,74,2,Yes,AI/ML
+STU462,Aishwarya B,EEE,4,7.35,80,90,75,80,54,2,Yes,Data Science
+STU463,Divya Krishnan,AI&DS,3,8.79,97,67,69,90,74,3,Yes,Web Development
+STU464,Vignesh Kumar,Mechanical,4,7.96,69,74,73,95,90,4,No,Cloud Computing
+STU465,Divya R,CSE,4,8.37,79,90,83,91,67,3,No,Data Science
+STU466,Swetha Krishnan,ECE,3,6.35,63,74,66,72,72,0,Yes,Web Development
+STU467,Sanjay Kumar,EEE,3,7.84,82,66,71,74,91,1,No,Data Science
+STU468,Nithya M,CSE,4,7.64,79,50,88,81,83,4,Yes,Web Development
+STU469,Priya M,AI&DS,4,6.98,91,77,68,82,48,3,No,AI/ML
+STU470,Aishwarya M,EEE,4,9.21,71,60,72,64,76,3,Yes,Data Science
+STU471,Swetha R,IT,3,8.87,91,92,78,86,92,3,No,Data Science
+STU472,Keerthana R,AI&DS,3,8.58,96,96,80,85,83,1,Yes,Web Development
+STU473,Rahul R,Mechanical,3,9.67,79,55,64,85,88,0,Yes,Cloud Computing
+STU474,Arun Krishnan,Mechanical,3,7.56,45,70,73,93,80,5,No,Cybersecurity
+STU475,Pooja Kumar,CSE,4,9.26,84,58,72,71,89,2,No,AI/ML
+STU476,Vijay Kumar,IT,4,7.41,79,81,69,80,65,2,No,Cybersecurity
+STU477,Praveen Kumar,ECE,3,8.05,46,35,86,77,85,0,Yes,Web Development
+STU478,Ravi Devi,ECE,3,6.47,64,42,59,76,80,4,No,Web Development
+STU479,Keerthana Devi,CSE,3,8.46,88,65,63,89,89,4,Yes,Web Development
+STU480,Sanjay Devi,Mechanical,4,8.38,43,60,41,73,80,4,Yes,Web Development
+STU481,Monisha B,AI&DS,3,8.62,85,57,77,88,64,0,No,Cloud Computing
+STU482,Karthik S,IT,4,7.47,84,63,99,93,68,5,Yes,Web Development
+STU483,Nithya M,IT,3,8.57,67,57,64,95,73,3,No,AI/ML
+STU484,Ananya Sharma,CSE,4,8.41,86,67,92,79,66,3,No,Web Development
+STU485,Nithya Prakash,ECE,3,7.64,80,74,64,83,89,4,Yes,Web Development
+STU486,Vignesh M,EEE,3,7.52,93,67,64,100,85,1,No,Data Science
+STU487,Pooja S,CSE,3,8.98,83,60,77,87,94,0,Yes,Cloud Computing
+STU488,Praveen B,CSE,3,5.66,70,60,65,84,65,2,Yes,Cybersecurity
+STU489,Ananya Kumar,ECE,3,9.69,65,67,28,75,57,2,Yes,AI/ML
+STU490,Vijay Devi,Mechanical,3,5.78,46,53,51,93,71,2,Yes,Data Science
+STU491,Ravi B,AI&DS,4,7.93,81,86,55,100,67,1,No,Cybersecurity
+STU492,Priya M,IT,4,8.44,76,55,71,84,70,3,No,Cybersecurity
+STU493,Divya M,Mechanical,3,9.42,86,68,97,93,73,3,No,AI/ML
+STU494,Aishwarya S,ECE,4,7.5,90,75,56,100,66,2,Yes,Web Development
+STU495,Pooja Prakash,Mechanical,3,5.98,46,66,98,81,89,3,No,Cloud Computing
+STU496,Aishwarya S,CSE,4,7.12,71,60,66,96,71,2,No,Web Development
+STU497,Ananya Raj,Mechanical,3,7.67,70,69,56,95,73,1,No,Web Development
+STU498,Vignesh Kumar,EEE,3,8.59,80,69,71,95,84,3,No,Web Development
+STU499,Monisha S,AI&DS,3,6.06,76,63,82,63,70,0,Yes,AI/ML
+STU500,Arun S,AI&DS,3,7.67,83,53,66,96,73,2,No,Data Science
